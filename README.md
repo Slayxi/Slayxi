@@ -11,13 +11,6 @@
 
 <br/>
 
-<a href="https://github.com/Slayxi?tab=repositories">
-  <img src="https://img.shields.io/badge/Projects-Explore-21262d?style=flat-square&logo=github&logoColor=c9d1d9" alt="Projects"/>
-</a>
-<a href="https://github.com/Slayxi?tab=followers">
-  <img src="https://img.shields.io/github/followers/Slayxi?style=flat-square&color=21262d&label=Followers&labelColor=161b22" alt="Followers"/>
-</a>
-
 </div>
 
 ---
